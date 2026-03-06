@@ -8,16 +8,12 @@ Ce repository contient l'ensemble des travaux réalisés par le Groupe 2 concern
 ---
 
 ## 👥 Composition du Groupe
-1. **TUPEMUNI KALONJI Honore** (Chef de groupe)
-2. MBAZAMBA ONKETU Michael
-3. MULOMBW A MULOMBW
-4. BOKULU BUENGA Benjamin
-5. BARUANI MASIMANGO Franklin
-6. TATY YAMBA EPAÏNETE
-7. ZOLA JOSPHAT
-8. SEKE UMBA MICHAELANGE
-9. MENA NKWETO Nathan
-10. TSHILOMBA MPOYI Dorxa
+1. **TUPEMUNI KALONJI Honoré**
+2. BOKULU BUENGE Benjamin
+3. MULOMBW -A MULOMBW Elie
+4. MENA NKWETO Nathan
+5. BUDIONGO ZOLA Josaphat
+6. BARUANI MASIMANGO Franklin
 
 ---
 
